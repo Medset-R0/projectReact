@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Hotel Reservations",
+    "description": "Webpage with hotel booking functionality",
+    "image": "hotel.png",
+    "accent": "#642393",
+    "source": "https://github.com/Medset_R0/hotel-reservations",
+    "docs": "",
+    "year": "2025-2026"
+  },
+  {
+    "id": 2,
+    "name": "Nuclear mini-game",
+    "description": "Small game to demonstrate basic game development concepts",
+    "image": "nuclear.png",
+    "accent": "#999708",
+    "source": "",
+    "docs": "",
+    "year": "2024"
+  },
+  {
+    "id": 3,
+    "name": "Project 3",
+    "description": "Quick project description",
+    "image": "project3.png",
+    "accent": "#008806",
+    "source": "",
+    "docs": "",
+    "year": "2026-Ongoing"
+  },
+  {
+    "id": 4,
+    "name": "Project 4",
+    "description": "Quick project description",
+    "image": "",
+    "accent": "#535353",
+    "source": "",
+    "docs": "",
+    "year": "2024"
+  },
+  {
+    "id": 5,
+    "name": "Recipe Finder",
+    "description": "Search recipes by the ingredients you have at home",
+    "image": "",
+    "accent": "#a8491c",
+    "source": "",
+    "docs": "",
+    "year": "2025-2026"
+  },
+  {
+    "id": 6,
+    "name": "Task Board",
+    "description": "Simple board to organise the work of a small team",
+    "image": "",
+    "accent": "#1c5fa8",
+    "source": "",
+    "docs": "",
+    "year": "2026-Ongoing"
+  },
+  {
+    "id": 7,
+    "name": "Weather Dashboard",
+    "description": "Daily and weekly forecast for your city",
+    "image": "",
+    "accent": "#0f7a7a",
+    "source": "",
+    "docs": "",
+    "year": "2024"
+  }
+]

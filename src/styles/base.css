@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark; 
+
+  --alpha: #222;
+  --invert: #fff;
+
+  --background: #272117;
+  --foreground: #fbf5ea;
+  --stitch-col: rgb(from var(--foreground) r g b / 0.2);
+
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+:root,
+[data-bs-theme="dark"] {
+  --bs-body-font-family: "IBM Plex Sans", sans-serif;
+  --bs-body-line-height: normal;
+  --bs-body-bg: var(--background);
+  --bs-body-color: var(--foreground);
+}
+
+html,
+body,
+p {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+#background {
+  background-image: url(../assets/img/bg.png);
+  background-position: center;
+  background-size: cover;
+  filter: brightness(4);
+  opacity: 0.3;
+
+  width: 100vw;
+  height: 100vh;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  z-index: -1;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  background-color: #ffffff01;
+  backdrop-filter: blur(4px);
+}
+
+.page {
+  max-width: 800px;
+  min-height: 100vh;
+
+
+  gap: 2rem;
+}
+
+
+.page > header > .info > div .masked-icon {
+  width: 4rem;
+  height: 4rem;
+}
+
+
+.page > header > .info > div span {
+  line-height: 2.5cap;
+}
+
+.page > header > .info > div span b {
+  font-size: 2rem;
+}
+
+.page > header > .info > div span p {
+  font-size: 1.25rem;
+  opacity: 0.6;
+}
+
+.page > header > .menu a {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+
+.page > header > .tabs {
+  border-radius: 5px;
+  background-color: rgb(from var(--foreground) r g b / 0.08);
+}
+
+.page > header > .tabs .nav-link {
+  --bs-nav-link-padding-y: 0.625rem;
+  --bs-nav-link-font-weight: 600;
+  --bs-nav-link-color: var(--foreground);
+  --bs-nav-link-hover-color: var(--background);
+  --bs-nav-pills-link-active-color: var(--background);
+  --bs-nav-pills-link-active-bg: var(--foreground);
+}
+
+.page > header > .tabs .nav-link:hover,
+.page > header > .tabs .nav-link:focus-visible {
+  background-color: var(--foreground);
+  color: var(--background);
+}
+
+.page > footer p {
+  opacity: 0.6;
+}
+
+.page > footer a {
+  color: inherit;
+}

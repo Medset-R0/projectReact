@@ -1,0 +1,39 @@
+.projects > div > main { cursor: pointer; }
+.project-dialog { background: var(--background); color: var(--foreground); border: 4px solid; border-radius: 10px; max-width: 26rem; }
+
+/* Home: code editor */
+.editor { border-radius: 10px; overflow: hidden; background: #0d1117; font-family: "IBM Plex Mono", monospace; }
+.editor-bar { display: flex; align-items: center; gap: .5rem; padding: .6rem 1rem; background: #21262d; }
+.editor-bar i { width: .75rem; height: .75rem; border-radius: 50%; background: #ff5f57; }
+.editor-bar i:nth-child(2) { background: #febc2e; }
+.editor-bar i:nth-child(3) { background: #28c840; }
+.editor-bar span { margin-left: .75rem; opacity: .6; }
+.editor-body { padding: 2rem 1.5rem; line-height: 1.7; }
+.editor-body h1 { color: #7ee787; margin-bottom: 1rem; }
+.editor-body p { margin-bottom: 1rem; }
+
+
+/* Newsletter and Contact: same stitched card as the project cards, in grey */
+.bulletin, .contact { position: relative; padding: 2rem 1.75rem; border-radius: 6px; border-bottom: 3px solid #0003; color: #222; color-scheme: light; }
+.bulletin { background: #aed0ee; }
+.contact { background: #dcdcd8; }
+.bulletin::after, .contact::after { content: ""; position: absolute; inset: 6px; border: 2px dashed #0003; border-radius: 4px; pointer-events: none; }
+.bulletin h1, .contact h1 { font-size: 1.5rem; font-weight: 700; }
+.bulletin h2 { font-size: 1.125rem; }
+.bulletin article { border-top: 2px dashed #0003; padding-top: 1rem; margin-top: 1rem; }
+.bulletin form { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; }
+.bulletin input { flex: 1; min-width: 12rem; }
+.status { margin-top: .75rem; font-weight: 600; }
+.status.ok { color: #14612a; }
+.status.error { color: #9b1c10; }
+
+.contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem; }
+.contact form { display: flex; flex-direction: column; gap: 1rem; }
+.contact label { display: flex; flex-direction: column; gap: .35rem; }
+
+/* z-index keeps fields and buttons above the stitched border */
+.bulletin input, .contact input, .contact textarea { position: relative; z-index: 1; background: #fff; color: #222; border: 1px solid #777; border-radius: 6px; padding: .6rem .75rem; }
+.bulletin input::placeholder { color: #666; }
+.bulletin button, .contact button { position: relative; z-index: 1; background: #222; color: #fff; border: 0; border-bottom: 2px solid #0004; border-radius: 6px; padding: .6rem 1.25rem; font-weight: 600; }
+.contact button { align-self: flex-start; }
+

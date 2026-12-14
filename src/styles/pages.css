@@ -1,0 +1,45 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.panel {
+  border: 2px dashed var(--stitch-col);
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+.panel h1,
+.panel h2 {
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+.panel h1 { font-size: 2rem; }
+.panel h2 { font-size: 1.5rem; }
+.panel p { opacity: 0.8; }
+.panel p a { color: inherit; }
+
+.actions {
+  margin-top: 1.25rem;
+}
+
+.actions .btn-portfolio {
+  --bs-btn-padding-x: 1rem;
+  --bs-btn-padding-y: 0.625rem;
+  --bs-btn-font-weight: 600;
+  --bs-btn-border-width: 0;
+  --bs-btn-border-radius: 5px;
+  --bs-btn-color: var(--foreground);
+  --bs-btn-bg: rgb(from var(--foreground) r g b / 0.08);
+  --bs-btn-hover-color: var(--background);
+  --bs-btn-hover-bg: var(--foreground);
+  --bs-btn-active-color: var(--background);
+  --bs-btn-active-bg: var(--foreground);
+}
+
+.actions .btn-portfolio:focus-visible {
+  color: var(--background);
+  background-color: var(--foreground);
+}
